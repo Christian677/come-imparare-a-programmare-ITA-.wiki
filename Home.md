@@ -10,13 +10,13 @@
 <h3>Indice guida</h3>
 <ol>
 <li>Programmare non significa scrivere codice su una tastiera <li>
-<li> </li>
+<li> Che linguaggio devo scegliere per prima? </li>
 </ol>
 
 <hr>
 <h1 align="center">Programmare non significa scrivere codice su una tastiera</h1>
-<p align="center">Molti novizi, vedendo tutorial su internet pensano che programmare significhi solo digitare istruzioni per fare funzionare un programma. Non e` cosi`. Programmare richiede un pensiero logico, una certa attitudine. Per farla breve: <i>Il linguaggio di programmazione e` lo strumento con cui si traduce in istruzioni cio` che si e` pensato.</i> Spesso, prima di sviluppare un programma si crea un <i>Algoritmo</i>, cioe` una struttura in cui si raggruppa il ragionamento e i procedimenti di un programma. Quando si scrive un algoritmo, bisogna tenersi bene a mente che il computer e` stupide. Dovrete, quindi, descrivere precisamente in un certo ordine cio` che deve fare. Un piccolo errore compromette tutto il funzionamento di esso. <b>Un esempio di algoritmo reale: Una persone che deve prendere del latte dal frigorifero (Non e` sicuro che quest`ultimo sia presente.).</b>.</p>
-<p align="center"><i>Tenendo bene a mente che il computer e` stupido, descriviamo questo algoritmo reale, in ogni suo singolo passaggio:</i></p>
+<p align="center">Molti novizi, vedendo tutorial su internet pensano che programmare significhi solo digitare istruzioni per fare funzionare un programma. Non e` cosi`. Programmare richiede un pensiero logico, una certa attitudine. Per farla breve: <i>Il linguaggio di programmazione e` lo strumento con cui si traduce in istruzioni cio` che si e` pensato.</i> Spesso, prima di sviluppare un programma si crea un <i>Algoritmo</i>, cioe` una struttura in cui si raggruppa il ragionamento e i procedimenti di un programma. Quando si scrive un algoritmo, bisogna tenersi bene a mente che il computer e` stupido. Dovrete, quindi, descrivere precisamente in un certo ordine cio` che deve fare, seguendo la logica. Un piccolo errore compromette tutto il funzionamento del programma. <b>Un esempio di algoritmo reale: Una persona che deve prendere del latte dal frigorifero (<i>Non e` sicuro che il latte sia presente</i>.).</b>.</p>
+<p align="center"><i>Tenendo bene a mente che il computer sia stupido, descriviamo questo algoritmo reale, in ogni suo singolo passaggio, secondo una logicamente</i></p>
 <ol align="center">
 <li>Apre il frigorifero<li>
 <li>Una volta aperto, si trovera` davanti a diversi tipi di alimenti. Dovra`, dunque, <b>cercare</b> il latte in una <b>lista di alimenti</b>. </li>
@@ -31,7 +31,7 @@
 <hr>
 
 <h1 align="center"> <b>Che linguaggio devo scegliere come primo per imparare a programmare?</b></p>
-<p>Il linguaggio si sceglie in base a cio` che si vuole ambire (Sviluppo web, giochi, software etc...). Questi ambiti sono approfonditi sotto. Ora, partiamo dal presupposto che non abbiate di idea quale ambito scegliere. Il mio consiglio e` quello di iniziare con <i>C</i>, assecondando lo studio di esso tramite <i>algoritmi</i>. Il linguaggio <b>C</b> e` adatto ai novizi in quanto aiuta molto col pensiero logico. (<i>Nelle scuole fanno iniziare sempre con C</i>). Dopo aver appreso le basi logiche della programmazione, sarete in grado di cambiare linguaggio senza problemi. Nella programmazione, la logica e` sempre quella, cio` che cambia e` la sintassi. Per sintassi, si intende: Magari col linguaggio <b>Python</b> scrivi un istruzione di output con <tt>print("Hello world!")</tt>, invece col linguaggio <b>Java</b> <tt>system.out.println("Hello world!")</tt>. Dunque, cambia solo la sintassi, il modo in cui lo scrivi, il funzionamento(<b>la logica</b>) e` <b> invariata. </b> </p>
+<p>Il linguaggio si sceglie in base a cio` che si vuole ambire (Sviluppo web, giochi, software etc...). Questi ambiti sono approfonditi sotto. Ora, partiamo dal presupposto che non abbiate di idea quale ambito scegliere. Il mio consiglio e` quello di iniziare con <i>C</i>, assecondando lo studio di esso tramite <i>algoritmi</i>. Il linguaggio <b>C</b> e` adatto ai novizi in quanto aiuta molto col pensiero logico. (<i>Nelle scuole fanno iniziare sempre con C</i>). Dopo aver appreso le basi logiche della programmazione, sarete in grado di cambiare linguaggio senza problemi. Nella programmazione, la logica e` sempre quella, cio` che cambia e` la sintassi. Per sintassi, si intende il modo in cui scrivi istruzioni, per esempio: col linguaggio <b>Python</b> scrivi un istruzione di output con <tt>print("Hello world!")</tt>, invece col linguaggio <b>Java</b> <tt>system.out.println("Hello world!")</tt>. Dunque, cambia solo la sintassi, il modo in cui lo scrivi, il funzionamento(<b>la logica</b>) e` <b> invariata</b>. È invariato perché, pur scrivendo in modi diversi il codice, la funzione di esso rimane uguale, cioè <b>stampare a schermo</b> <tt>Hello world!</tt> </b> </p>
 
 
 
