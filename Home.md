@@ -33,6 +33,8 @@
 <h1 align="center"> <b>Che linguaggio devo scegliere come primo per imparare a programmare?</b></p>
 <p>Il linguaggio si sceglie in base a cio` che si vuole ambire (Sviluppo web, giochi, software etc...). Questi ambiti sono approfonditi sotto. Ora, partiamo dal presupposto che non abbiate di idea quale ambito scegliere. Il mio consiglio e` quello di iniziare con <i>C</i>, assecondando lo studio di esso tramite <i>algoritmi</i>. Il linguaggio <b>C</b> e` adatto ai novizi in quanto aiuta molto col pensiero logico. (<i>Nelle scuole fanno iniziare sempre con C</i>). Dopo aver appreso le basi logiche della programmazione, sarete in grado di cambiare linguaggio senza problemi. Nella programmazione, la logica e` sempre quella, cio` che cambia e` la sintassi. Per sintassi, si intende il modo in cui scrivi istruzioni, per esempio: col linguaggio <b>Python</b> scrivi un istruzione di output con <tt>print("Hello world!")</tt>, invece col linguaggio <b>Java</b> <tt>system.out.println("Hello world!")</tt>. Dunque, cambia solo la sintassi, il modo in cui lo scrivi, il funzionamento(<b>la logica</b>) e` <b> invariata</b>. È invariato perché, pur scrivendo in modi diversi il codice, la funzione di esso rimane uguale, cioè <b>stampare a schermo</b> <tt>Hello world!</tt> </b> </p>
 
+<h1 align="center"> <b>Devo essere portato??</b></h1>
+<p>Un grande dubbio di chi <b>comincia</b> è proprio questo. Secondo me, tutti, con la giusta costanza e dedizione possono diventare programmatori. Naturalmente, c'e' chi nasce con una mente più portata alla logica e dunque ha meno difficoltà. Son rare queste persone, ma esistono. In ogni cas</p>
 
 
  
