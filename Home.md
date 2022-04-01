@@ -41,8 +41,10 @@
 <p>Personalmente lo sconsiglio fortemente. Fare qualcosa che non ci piace per soldi e` controproduttivo. In particolare, nella programmazione sono presenti molti concetti e la chiave per impararli e` la <b>passione</b> insieme a costanza e dedizione. La programmazione e` un settore che si evolve costantemente, bisogna essere sempre aggiornati sulle nuove tecnologie. Se non ti piace in generale come mestiere, non praticarlo.   </p>
 <hr>
 <h1 align="center" <b>Serve avere una buona conoscenza della matematica e dell`inglese? </b> </h1>
-<p>Dell`inglese sicuramente ci vuole una buona conoscenza: ma non solo nella programmazione!. In particolare, in questo settore serve dato che molte documentazioni e forum sono in lingua inglese, oltre ai colleghi che potreste incontrare in imprese estere. Per la matematica, la risposta e`: dipende. Dipende da cosa vuoi ambire. Per esempio, in settori come lo sviluppo web la matematica non e` indispensabile. Quello che conta in questi tipi di settori e` la logica. In settori come l`intelligenza artificiale, sviluppo di giochi oltre alla logica e` fondamentale la conoscenza della matematica, spesso anche avanzata. </p>
-<hr>## # 
+<p>Dell`inglese sicuramente ci vuole una buona conoscenza: ma non solo nella programmazione!. In particolare, in questo settore serve dato che molte documentazioni e forum sono in lingua inglese, oltre ai colleghi che potreste incontrare in imprese estere. Per la matematica, la risposta e`: dipende. Dipende da cosa vuoi ambire. Per esempio, in settori come lo sviluppo web la matematica non e` indispensabile. Quello che conta in questi tipi di settori e` la logica. In settori come l`intelligenza artificiale, sviluppo di giochi oltre alla logica e` fondamentale la conoscenza della matematica, spesso anche avanzata.
+<h1 align="center" <b>Serve avere una laurea per lavorare in questo settore? </b> </h1>
+<p><b>La cosa bella di questo lavoro è che non serve necessariamente la laurea per ottenere una carriera. </b> Sicuramente la laurea è un incentivo in più, tuttavia non è indispensable. Con la giusta formazione da autodidatta si può anche superare un laureato, dipende dal tuo impegno.</p>
+<hr>
 <h1 align="center" <b>PRO E CONTRO DELL`ESSERE PROGRAMMATORI (2022) </b> </h1>
 <h2>PRO</h2>
 <ul>
